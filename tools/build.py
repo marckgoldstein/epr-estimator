@@ -1,4 +1,7 @@
-"""Bundle everything into dist/epr-estimator.html, one file that opens by double-click.
+"""Bundle everything into one HTML file.
+
+It is written twice: dist/epr-estimator.html (to download and double-click) and
+index/index.html (the page GitHub Pages serves; the root index.html forwards to it).
 
 Usage: python3 tools/build_db.py && python3 tools/build.py
 """
@@ -21,6 +24,8 @@ for marker, value in {
     "/*APP*/": script(read("src/app.js")),
 }.items():
     html = html.replace(marker, value, 1)
-out = ROOT / "dist" / "epr-estimator.html"
-out.write_text(html, encoding="utf-8")
-print("built", out, out.stat().st_size, "bytes")
+for name in ("dist/epr-estimator.html", "index/index.html"):
+    out = ROOT / name
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(html, encoding="utf-8")
+    print("built", out, out.stat().st_size, "bytes")
