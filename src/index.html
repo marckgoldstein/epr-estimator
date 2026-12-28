@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>EPR Fee Estimator</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>EPR Fee Estimator</h1>
+    <p class="muted">Estimated US packaging EPR fees. <span id="asof"></span></p>
+  </div>
+  <nav aria-label="Sections">
+    <button type="button" data-tab="estimate" aria-current="page">Estimate</button>
+    <button type="button" data-tab="law">Law &amp; fee schedules</button>
+    <button type="button" data-tab="forecast">Forecast</button>
+    <button type="button" data-tab="about">About</button>
+  </nav>
+</header>
+<main>
+  <p id="loading" role="status">Loading fee schedules…</p>
+  <section id="estimate" hidden></section>
+  <section id="law" hidden></section>
+  <section id="forecast" hidden></section>
+  <section id="about" hidden></section>
+</main>
+<div id="tip" popover="manual" role="tooltip"></div>
+<script>/*SQLJS*/</script>
+<script>/*DATA*/</script>
+<script>/*CALC*/</script>
+<script>/*APP*/</script>
+</body>
+</html>
