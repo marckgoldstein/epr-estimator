@@ -2,11 +2,7 @@
 
 Estimates US packaging EPR fees by product line and state. Runs entirely in the browser.
 
-**Use it:** build it (below), then open `dist/epr-estimator.html`. No install, server or login.
-
-The fee rate files (`data/`) and the built app (`dist/`) are not in this repository yet.
-To recreate the rates, download the three 2027 schedule PDFs named in `tools/extract.py` into a folder, then run
-`mkdir -p data && python3 tools/extract.py <that folder> data` before the steps below (needs `pdftotext`).
+**Use it:** open `dist/epr-estimator.html`. No install, server or login.
 
 ## Layout
 | Path | What it is |
@@ -18,7 +14,7 @@ To recreate the rates, download the three 2027 schedule PDFs named in `tools/ext
 
 ## Rebuild and check
     python3 tools/reconcile.py      # do stored rates still match the published schedules?
-    mkdir -p dist && python3 tools/build_db.py && python3 tools/build.py
+    python3 tools/build_db.py && python3 tools/build.py
     node --test tests/calc.test.js
 
 ## Adding a new schedule

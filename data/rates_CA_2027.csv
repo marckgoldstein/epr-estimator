@@ -1,0 +1,96 @@
+code,category,rate,reuse,ppmf_lb,ppmf_unit
+G1N,Glass - Bottles and Jars w/o plastic component,0.02,,,
+G1P,Glass - Bottles and Jars w/plastic component,0.02,0.03,0.26,0.001
+G2N,Glass - Other Forms w/o plastic component,0.14,,,
+G2P,Glass - Other Forms w/plastic component,0.14,0.03,0.26,0.001
+G3N,Glass - Small - Two or more sides measuring 2” or less w/o plastic component,0.02,,,
+G3P,Glass - Small - Two or more sides measuring 2” or less w/ plastic component,0.02,0.03,0.26,0.001
+C1N,Ceramic - All Forms w/o plastic component,0.26,,,
+C1P,Ceramic - All Forms w/plastic component,0.26,0.03,0.26,0.001
+C2N,Ceramic - Small - Two or more sides measuring 2” or less w/o plastic component,0.26,,,
+C2P,Ceramic - Small - Two or more sides measuring 2” or less w/ plastic component,0.26,0.03,0.26,0.001
+M1N,Aluminum - Non-aerosol Container w/o plastic component,0.01,,,
+M1P,Aluminum - Non-aerosol Container w/plastic component,0.01,0.03,0.26,0.001
+M2N,Aluminum - Foil sheets w/o plastic component,0.17,,,
+M2P,Aluminum - Foil sheets w/plastic component,0.17,0.03,0.26,0.001
+M3N,Aluminum - Foil Molded Containers w/o plastic component,0.11,,,
+M3P,Aluminum - Foil Molded Containers w/plastic component,0.11,0.03,0.26,0.001
+M4P,Aluminum - Aerosol Can w/plastic component,0.08,0.03,0.26,0.001
+M5N,Aluminum - Other Forms w/o plastic component,0.16,,,
+M5P,Aluminum - Other Forms w/plastic component,0.16,0.03,0.26,0.001
+M6N,Tin/Steel/Bimetal - Non-aerosol Container w/o plastic component,0.02,,,
+M6P,Tin/Steel/Bimetal - Non-aerosol Container w/ plastic component,0.02,0.03,0.26,0.001
+M7P,Tin/Steel/Bimetal - Aerosol Can w/plastic component,0.08,0.03,0.26,0.001
+M8N,Tin/Steel/Bimetal - Other Forms w/o plastic component,0.05,,,
+M8P,Tin/Steel/Bimetal - Other Forms w/plastic component,0.05,0.03,0.26,0.001
+M9N,Other Nonferrous - All Forms w/o plastic component,0.19,,,
+M9P,Other Nonferrous - All Forms w/plastic component,0.19,0.03,0.26,0.001
+M10N,Other Ferrous - All Forms w/o plastic component,0.16,,,
+M10P,Other Ferrous - All Forms w/plastic component,0.16,0.03,0.26,0.001
+M12N,Metal - Small - Two or more sides measuring 2” or less w/o plastic component,0.17,,,
+M12P,Metal - Small - Two or more sides measuring 2” or less w/plastic component,0.26,0.03,0.26,0.001
+PF1N,Paper/Fiber - Kraft Paper - All Forms w/o plastic component,0.02,,,
+PF1P,Paper/Fiber - Kraft Paper - All Forms w/ plastic component,0.02,0.03,0.26,0.001
+PF14N,Paper/Fiber - Molded Fiber - All Forms w/o plastic component,0.02,,,
+PF14P,Paper/Fiber - Molded Fiber - All Forms w/ plastic component,0.08,0.03,0.26,0.001
+PF15P,Paper/Fiber - Aseptic Cartons,0.07,0.03,0.26,0.001
+PF5P,Paper/Fiber - Gable-top Cartons,0.07,0.03,0.26,0.001
+PF7P,Paper/Fiber - Multi-Material Laminate - Other Forms w/plastic component,0.17,0.03,0.26,0.001
+PF8N,Paper/Fiber - Waxed Cardboard w/o plastic component,0.04,,,
+PF8P,Paper/Fiber - Waxed Cardboard w/plastic component,0.19,0.03,0.26,0.001
+PF9N,Paper/Fiber - Cardboard w/o plastic component,0.03,,,
+PF9P,Paper/Fiber - Cardboard w/plastic component,0.03,0.03,0.26,0.001
+PF10N,Paper/Fiber - Paperboard - All Forms w/o plastic component,0.02,,,
+PF10P,Paper/Fiber - Paperboard - All Forms w/ plastic component,0.05,0.03,0.26,0.001
+PF17P,Paper/Fiber - Multi-Material Laminate - Paperboard with a Plastic Coating/Lining,0.07,0.03,0.26,0.001
+PF11N,Paper/Fiber - White Paper - All Forms w/o plastic component,0.03,,,
+PF11P,Paper/Fiber - White Paper - All Forms w/ plastic component,0.03,0.03,0.26,0.001
+PF12N,Paper/Fiber - Other/Mixed Paper - All Forms w/o plastic component,0.03,,,
+PF12P,Paper/Fiber - Other/Mixed Paper - All Forms w/plastic component,0.03,0.03,0.26,0.001
+PF16N,Paper/Fiber - Small - Two or more sides measuring 2” or less w/o plastic component,0.04,,,
+PF16P,Paper/Fiber - Small - Two or more sides measuring 2” or less w/plastic component,0.26,0.03,0.26,0.001
+P1P,"PET (#1) - Bottles, Jugs, and Jars (Clear/Natural)",0.12,0.03,0.26,0.001
+P2P,"PET (#1) - Bottles, Jugs, and Jars (Pigmented/ Color)",0.13,0.03,0.26,0.001
+P38P,"PET (#1) - Other Rigid Containers, Cups, Lids, Plates, Trays, Tubs",0.15,0.03,0.26,0.001
+P39P,PET (#1) - Other Rigid Items,0.19,0.03,0.26,0.001
+P6P,"HDPE (#2) - Bottles, Jugs and Jars (Clear/ Natural)",0.1,0.03,0.26,0.001
+P7P,"HDPE (#2) - Bottles, Jugs and Jars (Pigmented/ Color)",0.13,0.03,0.26,0.001
+P8P,HDPE (#2) - Pails & Buckets,0.16,0.03,0.26,0.001
+P40P,HDPE (#2) - Other Rigid Items,0.13,0.03,0.26,0.001
+P11P,PVC (#3) - Rigid Items,0.26,0.03,0.26,0.001
+P13P,"LDPE (#4) - Bottles, Jugs and Jars",0.2,0.03,0.26,0.001
+P14P,LDPE (#4) - Other Rigid Items,0.2,0.03,0.26,0.001
+P17P,"PP (#5) - Bottles, Jugs and Jars",0.16,0.03,0.26,0.001
+P41P,"PP (#5) - Other Rigid Containers, Cups, Lids, Plates, Trays, Tubs",0.12,0.03,0.26,0.001
+P19P,PP (#5) - Utensils,0.18,0.03,0.26,0.001
+P20P,PP (#5) - Other Rigid Items,0.14,0.03,0.26,0.001
+P23P,"PS (#6) - Expanded/Foamed Hinged Containers, Plates, Cups, Tubs, Trays, and Other Foamed Containers",0.14,0.03,0.26,0.001
+P42P,PS (#6) - Other Expanded/Foamed Forms,0.15,0.03,0.26,0.001
+P27P,PS (#6) - Utensils,0.26,0.03,0.26,0.001
+P43P,"PS (#6) - Solid Hinged Containers, Plates, Cups, Tubs, Trays, and Other Solid Containers",0.12,0.03,0.26,0.001
+P44P,Plastics and Polymers Designed for Compostability - Rigid Items,0.08,0.03,0.26,0.001
+P35P,Other/Mixed Plastics - Rigid Items,0.26,0.03,0.26,0.001
+P5P,PET (#1) - Flexible and Film Items,0.25,0.03,0.26,0.001
+P10P,HDPE (#2) - Flexible and Film Items,0.26,0.03,0.26,0.001
+P12P,PVC (#3) - Flexible and Film Items,0.3,0.03,0.26,0.001
+P15P,LDPE (#4) - Clear Non-Bag Film,0.25,0.03,0.26,0.001
+P16P,LDPE (#4) - Other Flexible and Film Items,0.24,0.03,0.26,0.001
+P21P,PP (#5) - Clear Non-Bag Film,0.27,0.03,0.26,0.001
+P22P,PP (#5) - Other Flexible and Film Items,0.27,0.03,0.26,0.001
+P29P,PS (#6) - Flexible and Film Items,0.3,0.03,0.26,0.001
+P45P,Plastics and Polymers Designed for Compostability - Flexible and Film Items,0.24,0.03,0.26,0.001
+P46P,Multi-Material Laminate - Pouches and Envelopes,0.25,0.03,0.26,0.001
+P33P,Multi-Material Laminate - Other Forms,0.24,0.03,0.26,0.001
+P34P,Other/Mixed Plastics - Textiles,0.27,0.03,0.26,0.001
+P36P,Other/Mixed Plastics - Flexible and Film Items,0.24,0.03,0.26,0.001
+P47P,Plastic - Small - Two or more sides measuring 2” or less,0.19,0.03,0.26,0.001
+WO1N,Wood/Organics - All Untreated Forms w/o plastic component,0.03,,,
+WO1P,Wood/Organics - All Untreated Forms w/ plastic component,0.18,0.03,0.26,0.001
+WO2N,Wood/Organics - All Treated or Painted Forms w/o plastic component,0.18,,,
+WO2P,Wood/Organics - All Treated or Painted Forms w/plastic component,0.18,0.03,0.26,0.001
+WO3N,Wood/Organics - Textiles w/o plastic component,0.18,,,
+WO3P,Wood/Organics - Textiles w/plastic component,0.18,0.03,0.26,0.001
+WO4N,Wood/Organics - Other Forms w/o plastic component,0.03,,,
+WO4P,Wood/Organics - Other Forms w/plastic component,0.18,0.03,0.26,0.001
+WO6N,Wood/Organics - Small - Two or more sides measuring 2” or less w/o plastic component,0.03,,,
+WO6P,Wood/Organics - Small - Two or more sides measuring 2” or less w/plastic component,0.18,0.03,0.26,0.001
