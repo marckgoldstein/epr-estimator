@@ -2,7 +2,7 @@
 
 Estimates US packaging EPR fees by product line and state. Runs entirely in the browser.
 
-**Use it online:** https://marckgoldstein.github.io/epr-estimator/ (once GitHub Pages is switched on: Settings, Pages,
+**Use it online:** https://marckgoldstein.github.io/epr-estimator/ (GitHub Pages: Settings, Pages,
 "Deploy from a branch", branch `main`, folder `/ (root)`).
 
 **Use it offline:** open `dist/epr-estimator.html`. No install, server or login.
